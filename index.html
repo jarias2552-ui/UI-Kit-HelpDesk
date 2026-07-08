@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Design System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <h1>Help Desk UI Kit</h1>
+        <p>Biblioteca oficial de componentes reutilizables para el Sistema de Gestión de Incidentes</p>
+    </header>
+
+    <main class="container">
+
+        <!-- BOTONES -->
+        <section class="component">
+            <h2>Botones</h2>
+            <p class="descripcion">
+                Botones utilizados en las diferentes acciones del sistema.
+            </p>
+
+            <div class="button-group">
+
+                <button class="btn btn-primary">
+                    Guardar Ticket
+                </button>
+
+                <button class="btn btn-secondary">
+                    Editar Ticket
+                </button>
+
+                <button class="btn btn-danger">
+                    Eliminar Ticket
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIOS -->
+
+        <section class="component">
+
+            <h2>Formularios</h2>
+
+            <p class="descripcion">
+
+                Componentes para el ingreso de información.
+
+            </p>
+
+            <form>
+
+                <label>Título del incidente</label>
+
+                <input type="text" placeholder="Ingrese el título del incidente">
+
+                <label>Responsable</label>
+
+                <input type="text" placeholder="Nombre del técnico">
+
+                <label>Área</label>
+
+                <input type="text" placeholder="Departamento">
+
+                <label>Prioridad</label>
+
+                <select>
+
+                    <option>Seleccione</option>
+
+                    <option>Alta</option>
+
+                    <option>Media</option>
+
+                    <option>Baja</option>
+
+                </select>
+
+            </form>
+
+        </section>
+
+        <!-- TARJETAS -->
+
+        <section class="component">
+
+            <h2>Tarjetas (Cards)</h2>
+
+            <p class="descripcion">
+
+                Ejemplo de visualización de tickets registrados.
+
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>Ticket #001</h3>
+
+                    <p>
+
+                        El usuario no puede acceder al sistema debido a un error
+                        de autenticación.
+
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="badge alta">
+
+                            Alta
+
+                        </span>
+
+                        <button class="btn btn-primary">
+
+                            Ver Ticket
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Ticket #002</h3>
+
+                    <p>
+
+                        Actualización del software antivirus del equipo de oficina.
+
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="badge media">
+
+                            Media
+
+                        </span>
+
+                        <button class="btn btn-secondary">
+
+                            Editar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Ticket #003</h3>
+
+                    <p>
+
+                        Instalación de una nueva impresora para el departamento
+                        financiero.
+
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="badge baja">
+
+                            Baja
+
+                        </span>
+
+                        <button class="btn btn-primary">
+
+                            Revisar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- BADGES -->
+
+        <section class="component">
+
+            <h2>Alertas (Badges)</h2>
+
+            <p class="descripcion">
+
+                Etiquetas para indicar la prioridad del incidente.
+
+            </p>
+
+            <div class="badges">
+
+                <span class="badge alta">
+                    Alta
+                </span>
+
+                <span class="badge media">
+                    Media
+                </span>
+
+                <span class="badge baja">
+                    Baja
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+
+            Universidad Técnica de Manabí<br>
+
+            Desarrollo de Sistemas Informáticos<br>
+
+            Design System - Help Desk
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
